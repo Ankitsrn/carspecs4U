@@ -1,0 +1,142 @@
+.comparison {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+}
+
+.comparison-selector {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.selector {
+  position: relative;
+}
+
+.selected-car {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #e0e6f0;
+  margin-bottom: 1rem;
+}
+
+.selected-car img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.selected-car h4 {
+  color: #003d7a;
+  font-weight: 700;
+  margin: 0;
+}
+
+.change-btn {
+  width: 100%;
+  background: #003d7a;
+  color: white;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.change-btn:hover {
+  background: #0052a3;
+  transform: translateY(-2px);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 2px solid #e0e6f0;
+  border-radius: 6px;
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 100;
+  box-shadow: 0 8px 16px rgba(0, 61, 122, 0.15);
+}
+
+.dropdown-item {
+  padding: 0.8rem;
+  border-bottom: 1px solid #f0f4f8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #333;
+}
+
+.dropdown-item:hover {
+  background: #f0f4f8;
+  color: #003d7a;
+  padding-left: 1.2rem;
+}
+
+.comparison-table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 61, 122, 0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table tr {
+  border-bottom: 1px solid #f0f4f8;
+}
+
+table tr:last-child {
+  border-bottom: none;
+}
+
+table td {
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.spec-name {
+  text-align: left;
+  background: #f8f9fa;
+  color: #003d7a;
+  font-weight: 700;
+  width: 30%;
+}
+
+table td {
+  color: #333;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .comparison {
+    padding: 2rem 1rem;
+  }
+
+  .comparison-selector {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  table td {
+    padding: 0.8rem;
+  }
+
+  .spec-name {
+    width: 40%;
+  }
+}

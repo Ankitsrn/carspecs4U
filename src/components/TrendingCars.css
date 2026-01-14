@@ -1,0 +1,81 @@
+.trending-cars {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.carousel-container {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 0.5rem 0;
+  flex: 1;
+}
+
+.carousel-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carousel-container::-webkit-scrollbar-track {
+  background: #f0f4f8;
+  border-radius: 3px;
+}
+
+.carousel-container::-webkit-scrollbar-thumb {
+  background: #0052a3;
+  border-radius: 3px;
+}
+
+.carousel-item {
+  flex: 0 0 280px;
+  min-width: 280px;
+}
+
+.carousel-btn {
+  background: linear-gradient(135deg, #003d7a 0%, #0052a3 100%);
+  color: white;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.carousel-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 61, 122, 0.2);
+}
+
+.carousel-btn.prev {
+  margin-left: auto;
+  order: -1;
+}
+
+@media (max-width: 768px) {
+  .trending-cars {
+    padding: 2rem 1rem;
+  }
+
+  .carousel-item {
+    flex: 0 0 240px;
+    min-width: 240px;
+  }
+
+  .carousel-btn {
+    width: 36px;
+    height: 36px;
+  }
+}

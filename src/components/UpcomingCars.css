@@ -1,0 +1,28 @@
+.upcoming-cars {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.upcoming-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.no-data {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #999;
+  padding: 3rem;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .upcoming-cars {
+    padding: 2rem 1rem;
+  }
+
+  .upcoming-grid {
+    grid-template-columns: 1fr;
+  }
+}

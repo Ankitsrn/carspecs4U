@@ -1,0 +1,162 @@
+.smart-search {
+  background: white;
+  padding: 40px;
+  margin: -30px auto 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  max-width: 1300px;
+  position: relative;
+  z-index: 10;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.search-container h2 {
+  color: #003d7a;
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.filter-grid {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.filter-group label {
+  font-weight: 600;
+  color: #003d7a;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filter-group select {
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23003d7a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 20px;
+  padding-right: 40px;
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: #0052a3;
+  box-shadow: 0 0 0 3px rgba(0, 82, 163, 0.1);
+}
+
+.filter-group select:hover {
+  border-color: #0052a3;
+}
+
+.filter-group select::-ms-expand {
+  display: none;
+}
+
+.search-filter-btn {
+  background: linear-gradient(135deg, #003d7a 0%, #0052a3 100%);
+  color: white;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 61, 122, 0.2);
+}
+
+.search-filter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 61, 122, 0.3);
+}
+
+.search-filter-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+  .filter-grid {
+    gap: 12px;
+  }
+
+  .filter-group {
+    min-width: 160px;
+    flex: 0 1 calc(50% - 6px);
+  }
+
+  .search-filter-btn {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .smart-search {
+    padding: 30px 20px;
+    margin: -20px auto 30px;
+  }
+
+  .search-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .filter-grid {
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .filter-group {
+    min-width: auto;
+    flex: 1 1 100%;
+  }
+
+  .search-filter-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .smart-search {
+    padding: 20px 15px;
+    margin: -15px auto 25px;
+  }
+
+  .search-container h2 {
+    font-size: 1.3rem;
+  }
+
+  .filter-group select {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+
+  .search-filter-btn {
+    padding: 11px 30px;
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,44 @@
+.cars-by-budget {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+}
+
+.budget-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.budget-tab {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  border-left: 4px solid #003d7a;
+}
+
+.budget-tab h3 {
+  color: #003d7a;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .cars-by-budget {
+    padding: 2rem 1rem;
+  }
+
+  .budget-tab {
+    padding: 1.5rem;
+  }
+
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,298 @@
+import type { Car, Review, News } from '../types'
+
+export const carsData: Car[] = [
+  {
+    id: 1,
+    name: 'Honda City',
+    brand: 'Honda',
+    model: 'City',
+    year: 2024,
+    priceRange: [700000, 1000000],
+    mileage: 17,
+    engine: '1.5L Petrol',
+    power: '121 PS',
+    torque: '145 Nm',
+    fuelType: 'Petrol',
+    transmission: 'Automatic',
+    bodyType: 'Sedan',
+    image: 'https://via.placeholder.com/400x300?text=Honda+City',
+    rating: 4.5,
+    reviews: 234,
+    safetyFeatures: ['ABS', '6 Airbags', 'ESP', 'Hill Assist'],
+    budget: 'under-10-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 2,
+    name: 'Maruti Swift',
+    brand: 'Maruti',
+    model: 'Swift',
+    year: 2024,
+    priceRange: [500000, 750000],
+    mileage: 20,
+    engine: '1.2L Petrol',
+    power: '83 PS',
+    torque: '113 Nm',
+    fuelType: 'Petrol',
+    transmission: 'Manual',
+    bodyType: 'Hatchback',
+    image: 'https://via.placeholder.com/400x300?text=Maruti+Swift',
+    rating: 4.3,
+    reviews: 412,
+    safetyFeatures: ['ABS', '2 Airbags', 'ISOFIX'],
+    budget: 'under-10-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 3,
+    name: 'Hyundai Creta',
+    brand: 'Hyundai',
+    model: 'Creta',
+    year: 2024,
+    priceRange: [1000000, 1400000],
+    mileage: 16,
+    engine: '1.5L Diesel',
+    power: '115 PS',
+    torque: '280 Nm',
+    fuelType: 'Diesel',
+    transmission: 'Automatic',
+    bodyType: 'SUV',
+    image: 'https://via.placeholder.com/400x300?text=Hyundai+Creta',
+    rating: 4.6,
+    reviews: 567,
+    safetyFeatures: ['ABS', '6 Airbags', 'ESP', 'Stability Control'],
+    budget: '10-20-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 4,
+    name: 'Tata Nexon',
+    brand: 'Tata',
+    model: 'Nexon',
+    year: 2024,
+    priceRange: [800000, 1200000],
+    mileage: 17,
+    engine: '1.5L Petrol',
+    power: '110 PS',
+    torque: '170 Nm',
+    fuelType: 'Petrol',
+    transmission: 'Automatic',
+    bodyType: 'SUV',
+    image: 'https://via.placeholder.com/400x300?text=Tata+Nexon',
+    rating: 4.4,
+    reviews: 345,
+    safetyFeatures: ['ABS', '6 Airbags', 'Traction Control'],
+    budget: '10-20-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 5,
+    name: 'Mahindra XUV700',
+    brand: 'Mahindra',
+    model: 'XUV700',
+    year: 2024,
+    priceRange: [1400000, 1800000],
+    mileage: 14,
+    engine: '2.0L Diesel',
+    power: '185 PS',
+    torque: '450 Nm',
+    fuelType: 'Diesel',
+    transmission: 'Automatic',
+    bodyType: 'SUV',
+    image: 'https://via.placeholder.com/400x300?text=Mahindra+XUV700',
+    rating: 4.7,
+    reviews: 623,
+    safetyFeatures: ['ABS', '7 Airbags', 'ADAS', 'Parking Assist'],
+    budget: '15-25-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 6,
+    name: 'Toyota Fortuner',
+    brand: 'Toyota',
+    model: 'Fortuner',
+    year: 2024,
+    priceRange: [2100000, 2800000],
+    mileage: 12,
+    engine: '2.8L Diesel',
+    power: '204 PS',
+    torque: '500 Nm',
+    fuelType: 'Diesel',
+    transmission: 'Automatic',
+    bodyType: 'SUV',
+    image: 'https://via.placeholder.com/400x300?text=Toyota+Fortuner',
+    rating: 4.8,
+    reviews: 891,
+    safetyFeatures: ['ABS', '8 Airbags', 'TSC', 'Hill Assist'],
+    budget: '25-lakhs-plus',
+    status: 'launched'
+  },
+  {
+    id: 7,
+    name: 'Kia Seltos',
+    brand: 'Kia',
+    model: 'Seltos',
+    year: 2024,
+    priceRange: [1050000, 1500000],
+    mileage: 15,
+    engine: '1.5L Petrol',
+    power: '115 PS',
+    torque: '144 Nm',
+    fuelType: 'Petrol',
+    transmission: 'Automatic',
+    bodyType: 'SUV',
+    image: 'https://via.placeholder.com/400x300?text=Kia+Seltos',
+    rating: 4.5,
+    reviews: 456,
+    safetyFeatures: ['ABS', '6 Airbags', 'ESP'],
+    budget: '10-20-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 8,
+    name: 'Skoda Slavia',
+    brand: 'Skoda',
+    model: 'Slavia',
+    year: 2024,
+    priceRange: [750000, 1100000],
+    mileage: 16,
+    engine: '1.0L TSI Petrol',
+    power: '110 PS',
+    torque: '175 Nm',
+    fuelType: 'Petrol',
+    transmission: 'Automatic',
+    bodyType: 'Sedan',
+    image: 'https://via.placeholder.com/400x300?text=Skoda+Slavia',
+    rating: 4.4,
+    reviews: 289,
+    safetyFeatures: ['ABS', '6 Airbags', 'ESP'],
+    budget: 'under-10-lakhs',
+    status: 'launched'
+  },
+  {
+    id: 9,
+    name: 'Citroen C3 Aircross',
+    brand: 'Citroen',
+    model: 'C3 Aircross',
+    year: 2024,
+    priceRange: [900000, 1300000],
+    mileage: 17,
+    engine: '1.2L Petrol',
+    power: '110 PS',
+    torque: '190 Nm',
+    fuelType: 'Petrol',
+    transmission: 'Automatic',
+    bodyType: 'Compact SUV',
+    image: 'https://via.placeholder.com/400x300?text=Citroen+C3',
+    rating: 4.3,
+    reviews: 267,
+    safetyFeatures: ['ABS', '6 Airbags', 'Stability Control'],
+    budget: '10-20-lakhs',
+    status: 'popular'
+  },
+  {
+    id: 10,
+    name: 'BMW i7',
+    brand: 'BMW',
+    model: 'i7',
+    year: 2024,
+    priceRange: [2500000, 3500000],
+    mileage: 0,
+    engine: 'Electric',
+    power: '516 PS',
+    torque: '765 Nm',
+    fuelType: 'Electric',
+    transmission: 'Automatic',
+    bodyType: 'Luxury Sedan',
+    image: 'https://via.placeholder.com/400x300?text=BMW+i7',
+    rating: 4.9,
+    reviews: 178,
+    safetyFeatures: ['ABS', '10 Airbags', 'ADAS', 'Autonomous Driving'],
+    budget: '25-lakhs-plus',
+    status: 'upcoming'
+  }
+]
+
+export const reviewsData: Review[] = [
+  {
+    id: 1,
+    title: 'Honda City 2024 - Comprehensive Review',
+    author: 'Expert Auto Reviewer',
+    rating: 4.5,
+    summary: 'The new Honda City offers excellent value for money with great comfort and reliability. Perfect for daily commuters.',
+    image: 'https://via.placeholder.com/300x200?text=Honda+Review'
+  },
+  {
+    id: 2,
+    title: 'Hyundai Creta - The Best Mid-Range SUV?',
+    author: 'Car Knowledge Hub',
+    rating: 4.6,
+    summary: 'Hyundai Creta stands out with its feature-rich cabin, powerful engine, and attractive design in the mid-range segment.',
+    image: 'https://via.placeholder.com/300x200?text=Hyundai+Review'
+  },
+  {
+    id: 3,
+    title: 'Mahindra XUV700 - Luxury Meets Performance',
+    author: 'Premium Auto Expert',
+    rating: 4.7,
+    summary: 'The XUV700 redefines the premium SUV segment with advanced features, smooth ride quality, and excellent safety ratings.',
+    image: 'https://via.placeholder.com/300x200?text=Mahindra+Review'
+  },
+  {
+    id: 4,
+    title: 'Maruti Swift - Efficiency at Its Best',
+    author: 'Value Car Reviewer',
+    rating: 4.3,
+    summary: 'Swift remains the go-to choice for budget-conscious buyers. Excellent fuel efficiency and proven reliability.',
+    image: 'https://via.placeholder.com/300x200?text=Maruti+Review'
+  }
+]
+
+export const newsData: News[] = [
+  {
+    id: 1,
+    title: 'New Electric Vehicles to Launch in 2024',
+    excerpt: 'Major automakers are launching their latest EV models with advanced battery technology and longer range capabilities.',
+    date: '2024-01-15',
+    image: 'https://via.placeholder.com/400x250?text=EV+News',
+    category: 'Electric Vehicles'
+  },
+  {
+    id: 2,
+    title: 'Safety Features Every Modern Car Should Have',
+    excerpt: 'Expert analysis on the latest safety technologies that are becoming standard in modern vehicles.',
+    date: '2024-01-14',
+    image: 'https://via.placeholder.com/400x250?text=Safety+News',
+    category: 'Safety'
+  },
+  {
+    id: 3,
+    title: 'Best Fuel Efficient Cars of 2024',
+    excerpt: 'Comprehensive guide on the most fuel-efficient vehicles across different segments and price ranges.',
+    date: '2024-01-13',
+    image: 'https://via.placeholder.com/400x250?text=Fuel+News',
+    category: 'Efficiency'
+  },
+  {
+    id: 4,
+    title: 'Hybrid vs Electric: Which is Right for You?',
+    excerpt: 'Detailed comparison between hybrid and electric vehicles to help you make the right choice.',
+    date: '2024-01-12',
+    image: 'https://via.placeholder.com/400x250?text=Hybrid+News',
+    category: 'Technology'
+  }
+]
+
+export const brands = [
+  'Honda', 'Maruti', 'Hyundai', 'Tata', 'Mahindra', 
+  'Toyota', 'Kia', 'Skoda', 'Citroen', 'BMW',
+  'Audi', 'Mercedes', 'Volkswagen', 'Ford', 'Jeep'
+]
+
+export const budgetRanges = [
+  { id: 'under-10-lakhs', label: 'Under ₹10 Lakhs' },
+  { id: '10-20-lakhs', label: '₹10-20 Lakhs' },
+  { id: '15-25-lakhs', label: '₹15-25 Lakhs' },
+  { id: '25-lakhs-plus', label: '₹25 Lakhs+' }
+]
+
