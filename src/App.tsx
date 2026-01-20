@@ -14,7 +14,6 @@ import Footer from './components/Footer'
 
 function App() {
   const [searchQuery, setSearchQuery] = useState('')
-  const [selectedCar, setSelectedCar] = useState<any | null>(null)
 
   useEffect(() => {
     const sections = document.querySelectorAll('section')
@@ -35,15 +34,6 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
-  useEffect(() => {
-    const handler = (e: Event) => {
-      const ce = e as CustomEvent
-      if (ce?.detail) setSelectedCar(ce.detail)
-    }
-    window.addEventListener('car-selected', handler as EventListener)
-    return () => window.removeEventListener('car-selected', handler as EventListener)
-  }, [])
-
   return (
     <div className="app">
       <Header searchQuery={searchQuery} setSearchQuery={setSearchQuery} />
@@ -57,19 +47,8 @@ function App() {
       <Reviews />
       <NewsSection />
       <Footer />
-      {selectedCar && (
-        // lazy import component to avoid circulars
-        <React.Suspense fallback={null}>
-          <CarDetailLoader car={selectedCar} onClose={() => setSelectedCar(null)} />
-        </React.Suspense>
-      )}
     </div>
   )
 }
-
-// Lazy-load the CarDetail page to keep bundle small
-import React from 'react'
-const CarDetail = React.lazy(() => import('./pages/CarDetail'))
-function CarDetailLoader(props: any) { return <CarDetail {...props} /> }
 
 export default App

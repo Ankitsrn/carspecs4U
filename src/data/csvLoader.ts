@@ -137,7 +137,7 @@ export async function loadCarsFromCSVs(): Promise<Car[]> {
       fuelType: fuel,
       transmission,
       bodyType: body,
-      image: '/placeholder-car.png',
+      image: row['Image'] || '/placeholder-car.png',
       rating: 4,
       reviews: 0,
       safetyFeatures: [],
